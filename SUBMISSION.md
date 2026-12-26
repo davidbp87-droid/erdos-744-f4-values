@@ -8,7 +8,7 @@ Chen–Erdős–Gyárfás–Schelp (only B+2 4-critical graph is K4; B+M3
 examples for n>=7) already implies these values for n!=5; this is an
 independent exhaustive verification including n=5. The asymptotic
 question was settled by Rödl–Tuza; nothing asymptotic is claimed.
-Repository: TO BE FILLED ON PUBLICATION.
+Repository: https://github.com/davidbp87-droid/erdos-744-f4-values
 
 ## Consent and disclosure
 
